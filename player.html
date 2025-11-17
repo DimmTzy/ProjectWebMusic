@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Player | DIMSYNC</title>
+  <link rel="stylesheet" href="css/player.css">
+</head>
+<body>
+
+  <!-- 🔹 Background Video -->
+  <video class="video-bg" autoplay muted loop>
+    <source src="video/vidio2.mp4" type="video/mp4">
+    Browser kamu tidak mendukung video background.
+  </video>
+
+  <!-- 🔹 Player -->
+  <div class="player-container">
+    <button class="close-btn" onclick="history.back()">×</button>
+
+    <div class="cover">
+      <img id="coverImage" src="" alt="Cover">
+    </div>
+
+    <div class="info">
+      <h2 id="songTitle">Loading...</h2>
+      <p id="artistName">Unknown Artist</p>
+    </div>
+
+    <div class="controls">
+      <button id="prevBtn"><img src="image/prev.png" alt="" width="20"></button>
+      <button id="playBtn"><img src="image/play1.png" alt="" width="17"></button>
+      <button id="nextBtn"><img src="image/next.png" alt="" width="20"></button>
+    </div>
+
+    <div class="progress-container">
+      <span id="currentTime">0:00</span>
+      <input type="range" id="progressBar" value="0" min="0" max="100">
+      <span id="duration">0:00</span>
+    </div>
+
+    <div class="volume">
+      <img src="image/volume.png" alt="" width="17">
+      <input type="range" id="volumeControl" min="0" max="1" step="0.01" value="1">
+    </div>
+
+    <audio id="audioPlayer"></audio>
+  </div>
+
+  <script src="js/player.js"></script>
+</body>
+</html>

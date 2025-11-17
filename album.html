@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Album | DIMSKY</title>
+  <link rel="stylesheet" href="css/album.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <span class="logo-icon"><img src="image/icon musik.png" alt="" width="30"></span>
+      <h1>&nbsp;DIMSYNC</h1>
+      <a onclick="history.back()" class="home-btn"><img src="image/home.png" width="23"></a>
+    </div>
+
+    <div class="search-container">
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Cari music & album..." />
+        <button type="button" onclick="searchPage()">
+          <img src="image/search.png" alt="search" width="15" />
+        </button>
+      </div>
+      <ul id="results" class="search-results"></ul>
+    </div>
+
+    <img src="image/profile.png" alt="profile" width="30" />
+  </header>
+
+  <main class="album-container">
+    <div class="album-info">
+      <img src="image/baskara putra.jpg" alt="Album Cover" />
+      <div class="album-text">
+        <h2>Hindia</h2>
+        <p>Album</p>
+        <p class="desc">dikenal puitis dan sarat makna, dengan tema seperti kesehatan mental, hubungan sosial, dan pencarian jati diri.</p>
+        <button class="play-btn">▶&nbsp; Mainkan</button>
+      </div>
+    </div>
+
+    <div class="tracklist">
+      <h3>Daftar Lagu</h3>
+      <table>
+        <tr>
+          <th>#</th>
+          <th>Judul</th>
+          <th>Artis</th>
+          <th>Durasi</th>
+          <th>Tindakan</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>Everything U Are</td>
+          <td>Hindia</td>
+          <td>3:56</td>
+          <td><button class="play" data-src="music/hindia/everything u are - Hindia.mp3"><img src="image/play.png" width="20"></button></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Rumah ke Rumah</td>
+          <td>Hindia</td>
+          <td>4:37</td>
+          <td><button class="play" data-src="music/hindia/Rumah Ke Rumah - Hindia.mp3"><img src="image/play.png" width="20"></button></td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- 🎵 Custom Audio Player -->
+<div class="music-player">
+  <div class="right">
+    <div class="track-info">
+      <h3 id="songTitle">Tidak ada lagu yang diputar</h3>
+    </div>
+    <div class="controls">
+      <button id="prevBtn">
+        <img src="image/prev.png" alt="" width="20">
+      </button>
+    
+      <button id="playPauseIcon">
+        <img id="playPauseImg" src="image/play1.png" alt="Play/Pause" width="13">
+      </button>
+    
+      <button id="nextBtn">
+        <img src="image/next.png" alt="" width="20">
+      </button>
+    </div>
+    
+    <div class="progress-container">
+      <span id="currentTime">0:00</span>
+      <input type="range" id="progressBar" value="0" min="0" max="100" step="0.1">
+      <span id="duration">0:00</span>
+    </div>
+  </div>
+</div>
+
+<audio id="audioPlayer"></audio>
+
+<div class="footer-bottom">
+  <p align="center">© 2025 Dimas XI RPL 1.</p>
+</div>
+</footer>
+
+  <script src="js/album.js"></script>
+</body>
+</html>

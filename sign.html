@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In | DIMSKY</title>
+  <link rel="stylesheet" href="css/sign.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-box">
+      <button class="close-btn" onclick="history.back()">×</button>
+
+      <h2>WELCOME BACK</h2>
+      <p class="subtitle">Masuk untuk melanjutkan perjalanan musik Anda</p>
+
+      <form id="loginForm">
+        <div class="input-group">
+          <label>E-mail</label>
+          <input type="email" id="email" placeholder="Masukan e-mail Anda" required>
+        </div>
+
+        <div class="input-group">
+          <label>Kata sandi</label>
+          <input type="password" id="password" placeholder="Masukkan kata sandi Anda" required>
+        </div>
+
+        <button type="submit" class="login-btn">Masuk</button>
+
+        <p class="divider">atau lanjutkan dengan</p>
+
+        <div class="social-login">
+          <button type="button" class="google">
+            <img src="image/google.png" alt=""> Google
+          </button>
+          <button type="button" class="facebook">
+            <img src="image/facebook.png" alt=""> Facebook
+          </button>
+          <button type="button" class="apple">
+            <img src="image/apple.png" alt=""> Apple
+          </button>
+        </div>
+
+        <p class="register-text">Belum punya akun? <a href="#">Daftar</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Popup notifikasi -->
+  <div class="popup" id="popup">
+    <div class="popup-box">
+      <h3 id="popup-title">Login Gagal</h3>
+      <p id="popup-message">Email atau kata sandi salah.</p>
+      <button class="popup-btn" onclick="closePopup()">OK</button>
+    </div>
+  </div>
+
+  <script src="js/sign.js"></script>
+</body>
+</html>

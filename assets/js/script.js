@@ -55,7 +55,7 @@ artistCards.forEach((card, index) => {
 showMoreBtn.addEventListener('click', () => {
   expanded = !expanded;
   artistCards.forEach((card, index) => {
-    card.style.display = expanded || index < 3 ? 'block' : 'none';
+    card.style.display = expanded || index < 3 ? '' : 'none';
     if (expanded) card.classList.add('fade-in');
   });
   showMoreBtn.textContent = expanded ? 'Tampilkan Lebih Sedikit' : 'Tampilkan Lainnya';
@@ -71,29 +71,32 @@ showMoreBtn.addEventListener('click', () => {
     const encoded = encodeURIComponent(input);
 
     if (lower.includes("hindia")) {
-      window.location.href = `album.html?album=${encoded}`;
+      window.location.href = `pages/album.html?album=${encoded}`;
     } else if (lower.includes("feast")) {
-      window.location.href = `album1.html?album=${encoded}`;
+      window.location.href = `pages/album1.html?album=${encoded}`;
     } else if (lower.includes("tenxi")) {
-      window.location.href = `album2.html?album=${encoded}`;
+      window.location.href = `pages/album2.html?album=${encoded}`;
     } else if (lower.includes("jemsii")) {
-      window.location.href = `album3.html?album=${encoded}`;
+      window.location.href = `pages/album3.html?album=${encoded}`;
     } else if (lower.includes("pamungkas")) {
-      window.location.href = `album4.html?album=${encoded}`;
+      window.location.href = `pages/album4.html?album=${encoded}`;
     } else if (lower.includes("naykilla")) {
-      window.location.href = `album5.html?album=${encoded}`;
+      window.location.href = `pages/album5.html?album=${encoded}`;
     } else if (lower.includes("nadin amizah")) {
-      window.location.href = `album6.html?album=${encoded}`;
+      window.location.href = `pages/album6.html?album=${encoded}`;
     } else if (lower.includes("sheila on 7")) {
-      window.location.href = `album7.html?album=${encoded}`;
+      window.location.href = `pages/album7.html?album=${encoded}`;
     } else if (lower.includes("nidji")) {
-      window.location.href = `album8.html?album=${encoded}`;
+      window.location.href = `pages/album8.html?album=${encoded}`;
     } else if (lower.includes("nadhif basalamah")) {
-      window.location.href = `album9.html?album=${encoded}`;
+      window.location.href = `pages/album9.html?album=${encoded}`;
     } else {
-      window.location.href = `player.html?song=${encoded}`;
+      window.location.href = `pages/player.html?song=${encoded}`;
     }
   }
+
+  // Ekspos fungsi agar tombol dengan onclick="searchPage()" tetap berfungsi
+  window.searchPage = searchPage;
 
   // Search realtime
   if (searchInput) {
@@ -115,30 +118,30 @@ showMoreBtn.addEventListener('click', () => {
 
               if (lowerSong.includes("album")) {
                 if (lowerSong.includes("hindia")) {
-                  window.location.href = `album.html?album=${encodedSong}`;
+                  window.location.href = `pages/album.html?album=${encodedSong}`;
                 } else if (lowerSong.includes("feast")) {
-                  window.location.href = `album1.html?album=${encodedSong}`;
+                  window.location.href = `pages/album1.html?album=${encodedSong}`;
                 } else if (lowerSong.includes("tenxi")) {
-                  window.location.href = `album2.html?album=${encodedSong}`;
+                  window.location.href = `pages/album2.html?album=${encodedSong}`;
                 } else if (lowerSong.includes("jemsi")) {
-                  window.location.href = `album3.html?album=${encodedSong}`;
+                  window.location.href = `pages/album3.html?album=${encodedSong}`;
                 } else if (lowerSong.includes("pamungkas")) {
-                  window.location.href = `album4.html?album=${encodedSong}`;
+                  window.location.href = `pages/album4.html?album=${encodedSong}`;
                 } else if (lowerSong.includes("naykilla")) {
-                  window.location.href = `album5.html?album=${encodedSong}`;
+                  window.location.href = `pages/album5.html?album=${encodedSong}`;
                 } else if (lowerSong.includes("nadin amizah")) {
-                  window.location.href = `album6.html?album=${encodedSong}`;
+                  window.location.href = `pages/album6.html?album=${encodedSong}`;
                 } else if (lowerSong.includes("sheila on 7")) {
-                  window.location.href = `album7.html?album=${encodedSong}`;
+                  window.location.href = `pages/album7.html?album=${encodedSong}`;
                 } else if (lowerSong.includes("nidji")) {
-                  window.location.href = `album8.html?album=${encodedSong}`;
+                  window.location.href = `pages/album8.html?album=${encodedSong}`;
                 } else if (lowerSong.includes("nadhif basalamah")) {
-                  window.location.href = `album9.html?album=${encodedSong}`;
+                  window.location.href = `pages/album9.html?album=${encodedSong}`;
                 } else {
-                  window.location.href = `album.html?album=${encodedSong}`;
+                  window.location.href = `pages/album.html?album=${encodedSong}`;
                 }
               } else {
-                window.location.href = `player.html?song=${encodedSong}`;
+                window.location.href = `pages/player.html?song=${encodedSong}`;
               }
             });
 
@@ -158,6 +161,16 @@ showMoreBtn.addEventListener('click', () => {
   // Tombol search diklik
   if (searchBtn) {
     searchBtn.addEventListener('click', searchPage);
+  }
+
+  // Tekan Enter untuk mencari
+  if (searchInput) {
+    searchInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        searchPage();
+      }
+    });
   }
 
   // Tutup popup saat klik di luar
@@ -181,39 +194,40 @@ showMoreBtn.addEventListener('click', () => {
 
       if (lower.includes("album")) {
         if (lower.includes("hindia")) {
-          window.location.href = `album.html?album=${encodedSong}`;
+          window.location.href = `pages/album.html?album=${encodedSong}`;
         } else if (lower.includes("feast")) {
-          window.location.href = `album1.html?album=${encodedSong}`;
+          window.location.href = `pages/album1.html?album=${encodedSong}`;
         } else if (lower.includes("tenxi")) {
-          window.location.href = `album2.html?album=${encodedSong}`;
+          window.location.href = `pages/album2.html?album=${encodedSong}`;
         } else if (lower.includes("jemsii")) {
-          window.location.href = `album3.html?album=${encodedSong}`;
+          window.location.href = `pages/album3.html?album=${encodedSong}`;
         } else if (lower.includes("pamungkas")) {
-          window.location.href = `album4.html?album=${encodedSong}`;
+          window.location.href = `pages/album4.html?album=${encodedSong}`;
         } else if (lower.includes("naykilla")) {
-          window.location.href = `album5.html?album=${encodedSong}`;
+          window.location.href = `pages/album5.html?album=${encodedSong}`;
         } else if (lower.includes("nadin amizah")) {
-          window.location.href = `album6.html?album=${encodedSong}`;
+          window.location.href = `pages/album6.html?album=${encodedSong}`;
         } else if (lower.includes("sheila on 7")) {
-          window.location.href = `album7.html?album=${encodedSong}`;
+          window.location.href = `pages/album7.html?album=${encodedSong}`;
         } else if (lower.includes("nidji")) {
-          window.location.href = `album8.html?album=${encodedSong}`;
+          window.location.href = `pages/album8.html?album=${encodedSong}`;
         } else if (lower.includes("nadhif basalamah")) {
-          window.location.href = `album9.html?album=${encodedSong}`;
+          window.location.href = `pages/album9.html?album=${encodedSong}`;
         } else {
-          window.location.href = `album.html?album=${encodedSong}`;
+          window.location.href = `pages/album.html?album=${encodedSong}`;
         } 
       } else {
-        window.location.href = `player.html?song=${encodedSong}`;
+        window.location.href = `pages/player.html?song=${encodedSong}`;
       }
     });
   });
 });
 const profileIcon = document.querySelector('.profile-icon');
-  const dropdown = document.querySelector('.dropdown');
-  const logout = document.getElementById('logout');
+const dropdown = document.querySelector('.dropdown');
+const logout = document.getElementById('logout');
 
-  // Klik ikon → tampil/sembunyikan dropdown
+// Klik ikon → tampil/sembunyikan dropdown
+if (profileIcon && dropdown) {
   profileIcon.addEventListener('click', () => {
     dropdown.style.display = dropdown.style.display === 'block' ? 'none' : 'block';
   });
@@ -224,9 +238,12 @@ const profileIcon = document.querySelector('.profile-icon');
       dropdown.style.display = 'none';
     }
   });
+}
 
-  // Klik Logout → pindah halaman
+// Klik Logout → pindah halaman
+if (logout) {
   logout.addEventListener('click', (e) => {
     e.preventDefault();
-    window.location.href = 'indexlogg.html'; // ganti dengan halaman tujuanmu
+    window.location.href = 'indexlogg.html';
   });
+}

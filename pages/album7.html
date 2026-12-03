@@ -4,44 +4,36 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Album | DIMSYNC</title>
-  <link rel="stylesheet" href="css/album.css">
+  <link rel="stylesheet" href="../assets/css/album.css">
 </head>
 <body>
-  <header>
+    <header>
     <div class="logo">
-      <span class="logo-icon"><img src="image/icon musik.png" alt="" width="30"></span>
+      <span class="logo-icon"><img src="../assets/image/icon musik.png" alt="" width="30"></span>
       <h1>&nbsp;DIMSYNC</h1>
-
-      <a onclick="history.back()" class="home-btn"><img src="image/home.png" width="20"></a>
-
-      <style>
-        a {
-          text-decoration: none; /* hilangkan garis bawah */
-          color: white; /* ubah warna teks */
-        }
-        </style>
-
     </div>
 
     <div class="search-container">
       <div class="search-bar">
-        <input type="text" id="searchInput" placeholder="Cari music & album...">
-        <button onclick=""><img src="image/search.png" alt="search" width="15"></button>
+        <input type="text" id="searchInput" placeholder="Cari musik & album...">
+        <button type="button" id="searchBtn" onclick="searchPage()" aria-label="Cari">
+          <img src="../assets/image/search.png" alt="search" width="15">
+        </button>
       </div>
-  
-      <!-- Popup hasil pencarian -->
       <ul id="results" class="search-results"></ul>
     </div>
 
-      </div>
+    <div class="header-actions">
+      <a href="../index.html" class="home-btn" title="Kembali ke beranda">
+        <img src="../assets/image/home.png" alt="Beranda" width="23">
+      </a>
+      <img src="../assets/image/profile.png" alt="Profile" width="30">
     </div>
-    
-    </nav>
   </header>
 
   <main class="album-container">
     <div class="album-info">
-      <img src="image/sheila.jpg" alt="Album Cover">
+      <img src="../assets/image/sheila.jpg" alt="Album Cover">
       <div class="album-text">
         <h2>Sheila On 7</h2>
         <p>Album</p>
@@ -52,6 +44,7 @@
 
     <div class="tracklist">
       <h3>Daftar Lagu</h3>
+      <div class="table-scroll">
       <table>
         <tr>
           <th>#</th>
@@ -65,17 +58,18 @@
           <td>Bila Kau Tak Disampingku</td>
           <td>Sheila On 7</td>
           <td>4:16</td>
-          <td><button class="play" data-src="music/sheila on 7/Bila Kau Tak Disampingku - Sheila On 7.mp3"><img src="image/play.png" width="20"></button></td>
+          <td><button class="play" data-src="../assets/music/sheila on 7/Bila Kau Tak Disampingku - Sheila On 7.mp3"><img src="../assets/image/play.png" width="20"></button></td>
         </tr>
         <tr>
           <td>2</td>
           <td>Dan...</td>
           <td>Sheila On 7</td>
           <td>4:49</td>
-          <td><button class="play" data-src="music/sheila on 7/Dan.mp3"><img src="image/play.png" width="20"></button></td>
+          <td><button class="play" data-src="../assets/music/sheila on 7/Dan.mp3"><img src="../assets/image/play.png" width="20"></button></td>
         </tr>
         <tr>
       </table>
+      </div>
     </div>
   </main>
   <!-- 🎵 Custom Audio Player -->
@@ -86,15 +80,15 @@
     </div>
     <div class="controls">
       <button id="prevBtn">
-        <img src="image/prev.png" alt="" width="20">
+        <img src="../assets/image/prev.png" alt="" width="20">
       </button>
     
       <button id="playPauseIcon">
-        <img id="playPauseImg" src="image/play1.png" alt="Play/Pause" width="13">
+        <img id="playPauseImg" src="../assets/image/play1.png" alt="Play/Pause" width="13">
       </button>
     
       <button id="nextBtn">
-        <img src="image/next.png" alt="" width="20">
+        <img src="../assets/image/next.png" alt="" width="20">
       </button>
     </div>
     
@@ -111,8 +105,8 @@
 <div class="footer-bottom">
   <p align="center">© 2025 Dimas XI RPL 1.</p>
 </div>
-</footer>
 
-  <script src="js/album.js"></script>
+
+  <script src="../assets/js/album.js"></script>
 </body>
 </html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Album | DIMSYNC</title>
+  <link rel="stylesheet" href="../assets/css/album.css">
+</head>
+<body>
+    <header>
+    <div class="logo">
+      <span class="logo-icon"><img src="../assets/image/icon musik.png" alt="" width="30"></span>
+      <h1>&nbsp;DIMSYNC</h1>
+    </div>
+
+    <div class="search-container">
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Cari musik & album...">
+        <button type="button" id="searchBtn" onclick="searchPage()" aria-label="Cari">
+          <img src="../assets/image/search.png" alt="search" width="15">
+        </button>
+      </div>
+      <ul id="results" class="search-results"></ul>
+    </div>
+
+    <div class="header-actions">
+      <a href="../index.html" class="home-btn" title="Kembali ke beranda">
+        <img src="../assets/image/home.png" alt="Beranda" width="23">
+      </a>
+      <img src="../assets/image/profile.png" alt="Profile" width="30">
+    </div>
+  </header>
+
+  <main class="album-container">
+    <div class="album-info">
+      <img src="../assets/image/nadhif.jpg" alt="Album Cover">
+      <div class="album-text">
+        <h2>Nadhif Basalamah</h2>
+        <p>Album</p>
+        <p class="desc">pop, pop-folk, dan indie-pop, dengan sentuhan soul dan R&B yang sering terdengar dalam vokalnya yang melodius.</p>
+        <button class="play-btn">▶&nbsp; Mainkan</button>
+      </div>
+    </div>
+
+    <div class="tracklist">
+      <h3>Daftar Lagu</h3>
+      <div class="table-scroll">
+      <table>
+        <tr>
+          <th>#</th>
+          <th>Judul</th>
+          <th>Artis</th>
+          <th>Durasi</th>
+          <th>Tindakan</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>Bergema Sampai Selamanya</td>
+          <td>Nadhif Basalamah</td>
+          <td>3:15</td>
+          <td><button class="play" data-src="../assets/music/nadhif basalamah/Bergema sampai selamanya - Nadhif Basalamah.mp3"><img src="../assets/image/play.png" width="20"></button></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Penjaga Hati</td>
+          <td>Nadhif Basalamah</td>
+          <td>4:06</td>
+          <td><button class="play" data-src="../assets/music/nadhif basalamah/penjaga hati.mp3"><img src="../assets/image/play.png" width="20"></button></td>
+        </tr>
+        <tr>
+      </table>
+      </div>
+    </div>
+  </main>
+  <!-- 🎵 Custom Audio Player -->
+<div class="music-player">
+  <div class="right">
+    <div class="track-info">
+      <h3 id="songTitle">Tidak ada lagu yang diputar</h3>
+    </div>
+    <div class="controls">
+      <button id="prevBtn">
+        <img src="../assets/image/prev.png" alt="" width="20">
+      </button>
+    
+      <button id="playPauseIcon">
+        <img id="playPauseImg" src="../assets/image/play1.png" alt="Play/Pause" width="13">
+      </button>
+    
+      <button id="nextBtn">
+        <img src="../assets/image/next.png" alt="" width="20">
+      </button>
+    </div>
+    
+    <div class="progress-container">
+      <span id="currentTime">0:00</span>
+      <input type="range" id="progressBar" value="0" min="0" max="100" step="0.1">
+      <span id="duration">0:00</span>
+    </div>
+  </div>
+</div>
+
+<audio id="audioPlayer"></audio>
+
+<div class="footer-bottom">
+  <p align="center">© 2025 Dimas XI RPL 1.</p>
+</div>
+
+
+  <script src="../assets/js/album.js"></script>
+</body>
+</html>

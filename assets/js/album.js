@@ -95,6 +95,16 @@ if (searchBtn) {
   searchBtn.addEventListener('click', searchPage);
 }
 
+// Tekan Enter untuk mencari
+if (searchInput) {
+  searchInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      searchPage();
+    }
+  });
+}
+
 // Tutup hasil pencarian saat klik di luar
 document.addEventListener('click', (e) => {
   if (!e.target.closest('.search-container')) {
@@ -140,12 +150,12 @@ document.addEventListener("DOMContentLoaded", () => {
     audio.play().catch(() => console.log("Autoplay diblokir."));
 
     if (playPauseImg) {
-      playPauseImg.src = "image/pause.png";
+      playPauseImg.src = "../assets/image/pause.png";
       playPauseImg.style.width = "13px";
     }
 
     if (songTitle) songTitle.textContent = `${title} - ${artist}`;
-    if (songCover) songCover.src = "image/baskara putra.jpg";
+    if (songCover) songCover.src = "../assets/image/baskara putra.jpg";
   }
 
   // Klik tombol play di tabel
@@ -182,10 +192,10 @@ document.addEventListener("DOMContentLoaded", () => {
     playPauseBtn.addEventListener("click", () => {
       if (audio.paused) {
         audio.play();
-        if (playPauseImg) playPauseImg.src = "image/pause.png";
+        if (playPauseImg) playPauseImg.src = "../assets/image/pause.png";
       } else {
         audio.pause();
-        if (playPauseImg) playPauseImg.src = "image/play1.png";
+        if (playPauseImg) playPauseImg.src = "../assets/image/play1.png";
       }
     });
   }

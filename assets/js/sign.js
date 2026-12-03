@@ -17,7 +17,7 @@ form.addEventListener("submit", function(e) {
     popup.classList.add("active");
 
     setTimeout(() => {
-      window.location.href = "index.html";
+      window.location.href = "../index.html";
     }, 1500);
   } else {
     popupTitle.textContent = "Login Gagal";

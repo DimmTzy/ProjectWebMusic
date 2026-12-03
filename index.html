@@ -4,42 +4,36 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Beranda | DIMSYNC</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <header>
+    <header>
     <div class="logo">
-      <span class="logo-icon"><img src="image/icon musik.png" alt="" width="30"></span>
+      <span class="logo-icon"><img src="assets/image/icon musik.png" alt="" width="30"></span>
       <h1>&nbsp;DIMSYNC</h1>
     </div>
 
     <div class="search-container">
       <div class="search-bar">
         <input type="text" id="searchInput" placeholder="Cari musik & album...">
-        <button type="button" id="searchBtn" onclick="searchPage()">
-          <img src="image/search.png" alt="search" width="15">
+        <button type="button" id="searchBtn" onclick="searchPage()" aria-label="Cari">
+          <img src="assets/image/search.png" alt="search" width="15">
         </button>
       </div>
-  
-      <!-- Popup hasil pencarian -->
       <ul id="results" class="search-results"></ul>
     </div>
 
-    </div>
     <div class="profile-menu">
-      <img src="image/profile.png" alt="Profile" class="profile-icon" width="30">
+      <img src="assets/image/profile.png" alt="Profile" class="profile-icon" width="30">
       <div class="dropdown">
-        <a href="indexlogg.html" id="logout">❗ &nbsp; Logout</a>
+        <a href="indexlogg.html" id="logout">Logout</a>
       </div>
     </div>
-    
-  </nav>
-    
   </header>
 
   <section class="hero">
     <div class="hero-left">
-      <img src="image/icon musik.png" class="rotate-slow" alt="Headphones">
+      <img src="assets/image/icon musik.png" class="rotate-slow" alt="Headphones">
     </div>
     <div class="hero-right">
       <h2>TEMUKAN<br>MUSIK BARU</h2>
@@ -51,44 +45,44 @@
     <div class="featured">
       <h3>ARTIS ALBUM </h3>
       <div class="artist-list" >
-        <a href="album2.html" class="artist-card">
-          <img src="image/tenxi.jpg" alt="Artist 1">
+        <a href="pages/album2.html" class="artist-card">
+          <img src="assets/image/tenxi.jpg" alt="Artist 1">
           <p>Tenxi</p>
         </a>
-        <a href="album.html" class="artist-card">
-          <img src="image/baskara putra.jpg" alt="Artist 2">
+        <a href="pages/album.html" class="artist-card">
+          <img src="assets/image/baskara putra.jpg" alt="Artist 2">
           <p>Hindia</p>
         </a>
-        <a href="album1.html" class="artist-card">
-          <img src="image/feast.jpg" alt="Artist 3">
+        <a href="pages/album1.html" class="artist-card">
+          <img src="assets/image/feast.jpg" alt="Artist 3">
           <p class="teks">Feast</p>
         </a>
-        <a href="album3.html" class="artist-card">
-          <img src="image/jemsii.png" alt="Artist 4">
+        <a href="pages/album3.html" class="artist-card">
+          <img src="assets/image/jemsii.png" alt="Artist 4">
           <p class="teks">Jemsii</p>
         </a>
-        <a href="album4.html" class="artist-card">
-          <img src="image/pamungkas.jpg" alt="Artist 5">
+        <a href="pages/album4.html" class="artist-card">
+          <img src="assets/image/pamungkas.jpg" alt="Artist 5">
           <p class="teks">Pamungkas</p>
         </a>
-        <a href="album5.html" class="artist-card">
-          <img src="image/naykila.png" alt="Artist 6">
+        <a href="pages/album5.html" class="artist-card">
+          <img src="assets/image/naykila.png" alt="Artist 6">
           <p class="teks">Naykilla</p>
         </a>
-        <a href="album6.html" class="artist-card">
-          <img src="image/nadin.jpg" alt="Artist 7">
+        <a href="pages/album6.html" class="artist-card">
+          <img src="assets/image/nadin.jpg" alt="Artist 7">
           <p class="teks">Nadin Amizah</p>
         </a>
-        <a href="album7.html" class="artist-card">
-          <img src="image/sheila.jpg" alt="Artist 8">
+        <a href="pages/album7.html" class="artist-card">
+          <img src="assets/image/sheila.jpg" alt="Artist 8">
           <p class="teks">Sheila On 7</p>
         </a>
-        <a href="album8.html" class="artist-card">
-          <img src="image/nidji.jpg" alt="Artist 9">
+        <a href="pages/album8.html" class="artist-card">
+          <img src="assets/image/nidji.jpg" alt="Artist 9">
           <p class="teks">Nidji</p>
         </a>
-        <a href="album9.html" class="artist-card">
-          <img src="image/nadhif.jpg" alt="Artist 10">
+        <a href="pages/album9.html" class="artist-card">
+          <img src="assets/image/nadhif.jpg" alt="Artist 10">
           <p class="teks">Nadhif Basalamah</p>
         </a>
       </div>
@@ -99,19 +93,19 @@
     <div class="playlist">
       <h3>MUSIK TREN</h3>
       <ul id="playlistUl">
-        <li><img src="image/music/berubah.jpg" alt="" width="25px" >&nbsp; Berubah</li>
-        <li><img src="image/music/tarot.jpg" alt="" width="25px">&nbsp; Tarot</li>
-        <li><img src="image/music/everything u are.png" alt="" width="25px">&nbsp; Everything U Are</li>
-        <li><img src="image/music/bintang5.jpg" alt="" width="25px">&nbsp; Bintang 5</li>
+        <li><img src="assets/image/music/berubah.jpg" alt="" width="25px" >&nbsp; Berubah</li>
+        <li><img src="assets/image/music/tarot.jpg" alt="" width="25px">&nbsp; Tarot</li>
+        <li><img src="assets/image/music/everything u are.png" alt="" width="25px">&nbsp; Everything U Are</li>
+        <li><img src="assets/image/music/bintang5.jpg" alt="" width="25px">&nbsp; Bintang 5</li>
       </ul>
     </div>
   </section>
   <div class="footer-bottom">
     <p align="center">© 2025 Dimas XI RPL 1.</p>
   </div>
-</footer>
 
 
-  <script src="js/script.js"></script>
+
+  <script src="assets/js/script.js"></script>
 </body>
 </html>
